@@ -1,0 +1,23 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	h1{
+	color:red;
+	font-style:italic;
+	text-align:center;
+	}
+</style>
+</head>
+<body>
+	<h1>Student Registered successfully</h1>
+	<h1>Student name = ${name}</h1>
+	<h1>Student age = ${age}</h1>
+	<h1>Email = ${email}</h1>
+	<h1>Gender = ${gender}</h1>
+</body>
+</html>
